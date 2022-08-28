@@ -1,0 +1,31 @@
+Welcome to the LVDSpec wiki!
+
+This is a GUI tool for being able to visualize stages, as well as view,edit and patch changes for Steve parameters.
+
+### How does this work?
+This tool uses parcel and yamlvd to be able to read values and stages as a text file. It then parses that information and visualizes it. Information for stages is loaded via .yaml files, while information for Steve is saved and loaded via prcxml files.
+Block boundaries are calculated based on the Camera boundaries of a stage
+
+### Terms
+| |
+| :- | 
+| **Steve LVD Settings** |
+| **material**: Material type of the weakest block |
+| **origin**: Used to offset the steve grid. Should be related to Stage Radius and FloorY|
+| **cell sensitivity**: A value between 0 and 1. Not sure what it does|
+| **line offset**: A value between 0 and 10. Not sure what it does |
+| **Side/Top/Bottom**: Distance from Camera where Steve cannot build a block |
+| |
+| **Camera Boundaries** |
+| **Left/Right/Top/Bottom**: Boundaries for the Camera of the stage |
+| **Center**: Center X and Y positions of the camera |
+| |
+| **Blastzone Boundaries** |
+| **Left/Right/Top/Bottom**: Boundaries for the Blastzone of the stage |
+| |
+| **Stage Data** |
+| **Radius**: Width of the stage divided by 2 |
+| **Top**: Highest platform; often the highest spawn point |
+| **Bottom**: Lowest part of the main stage. Walled stages should have their Bottom value lower than their Camera.Bottom value |
+| **FloorY**: Y position of the lowest floor of the stage, often the lowest spawn point |
+| **Origin**: Often 0,0; some stages may be shifted up by 200 to avoid hardcoded vertices. Set this to a multiple of 10 so that the Steve Grid shows properly |
