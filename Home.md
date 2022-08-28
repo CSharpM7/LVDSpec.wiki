@@ -18,7 +18,7 @@ Block boundaries are calculated based on the Camera boundaries of a stage
 | **Reset Values to Default**: Resets Steve LVD Settings to their original values |
 | **Wizzard**: Automatically calculates values |
 
-## **Camera/Blastzone Boundaries** 
+### **Camera/Blastzone Boundaries** 
 | |
 | :- | 
 | **Left/Right/Top/Bottom**: Boundaries for the Camera of the stage |
@@ -26,7 +26,7 @@ Block boundaries are calculated based on the Camera boundaries of a stage
 | **Blastzone Boundaries** |
 | **Left/Right/Top/Bottom**: Boundaries for the Blastzone of the stage |
 
-## **Stage Data** 
+### **Stage Data** 
 | |
 | :- | 
 | **Radius**: Width of the stage divided by 2 |
