@@ -29,3 +29,6 @@ Block boundaries are calculated based on the Camera boundaries of a stage
 | **Bottom**: Lowest part of the main stage. Walled stages should have their Bottom value lower than their Camera.Bottom value |
 | **FloorY**: Y position of the lowest floor of the stage, often the lowest spawn point |
 | **Origin**: Often 0,0; some stages may be shifted up by 200 to avoid hardcoded vertices. Set this to a multiple of 10 so that the Steve Grid shows properly |
+| **Canvas Settings** |
+| **Collisions To Show**: Max amount of collisions to show in the viewer |
+| **Reparse Stage Data**: Automatically fills out the Stage Data category based on the current level file as well as the max amount of collisions. This is useful for stages with a plethora of collisions that may not relevant (ie Dreamland GB) |
