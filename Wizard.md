@@ -1,0 +1,1 @@
+Not sure where to start for creating a competitively-viable stage? The built-in wizard button will automatically calculate all values for you! You will need to properly set all stage data before running this.
