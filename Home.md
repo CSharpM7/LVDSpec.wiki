@@ -6,6 +6,9 @@ This is a GUI tool for being able to visualize stages, as well as view,edit and 
 This tool uses parcel and yamlvd to be able to read values and stages as a text file. It then parses that information and visualizes it. Information for stages is loaded via `.yaml` files. Patch files are created as `.prcx` files in your mod's folder, and as `.prcxml` files in this tool's workspace. The tool uses `.prcxml` to load data whenever a level file is loaded again.
 Block boundaries are calculated based on the Camera boundaries of a stage
 
+## Workspaces
+Workspaces are used to save all the data for each stage you export. You can use multiple workspaces if you are working on multiple different mods for the same stage. Workspaces can be set via the File menu.
+
 ## Terms
 ### **Steve LVD Settings** 
 | **material**: Material type of the weakest block |
